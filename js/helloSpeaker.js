@@ -1,0 +1,14 @@
+(function (window) {
+    'use strict';
+  
+    var speakWord = "Hello";
+  
+    var helloSpeaker = {
+      speak: function (name) {
+        console.log(speakWord + " " + name);
+      }
+    };
+  
+    window.helloSpeaker = helloSpeaker;
+  })(window);
+  
